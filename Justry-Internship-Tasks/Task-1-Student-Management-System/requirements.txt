@@ -1,0 +1,8 @@
+# No external dependencies required for the core application.
+# Python standard libraries are sufficient (sqlite3, csv, json, logging).
+
+# Recommended for development/linting:
+pytest>=7.0.0
+flake8>=5.0.4
+mypy>=0.971
+black>=22.8.0
